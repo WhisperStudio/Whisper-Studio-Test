@@ -11,7 +11,7 @@ import LineChart from "./LineChart2"; // <-- universell linechart (endre sti hvi
 
 const db = getFirestore();
 
-// Tilpass disse to hvis dine feltnavn er annerledes:
+// Tilpass disse to hvis dine feltnavn er annerledes:.
 const VISITOR_COLLECTION = 'visitors';
 const TIMESTAMP_FIELD = 'timestamp'; // f.eks 'createdAt'
 
